@@ -1,0 +1,1097 @@
+
+/* =========================================
+   CACTUS BOOKSTORE
+   Complete Main Stylesheet
+========================================= */
+
+
+/* =========================================
+   1. DESIGN VARIABLES
+========================================= */
+
+:root {
+    --color-primary: #245c42;
+    --color-primary-dark: #173d2c;
+    --color-background: #f8f5ed;
+    --color-surface: #ffffff;
+    --color-text: #252c26;
+    --color-muted: #747b72;
+    --color-accent: #c49a55;
+
+    --font-main: Arial, sans-serif;
+
+    --page-width: 1200px;
+    --page-padding: 24px;
+
+    --radius-small: 8px;
+    --radius-large: 24px;
+    --radius-pill: 50px;
+
+    --shadow-soft: 0 20px 50px rgba(28, 54, 39, 0.12);
+}
+
+
+/* =========================================
+   2. GENERAL STYLING
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+.site-header {
+    background: var(--color-background);
+}
+
+.navbar {
+    max-width: var(--page-width);
+    margin: auto;
+    padding: 24px var(--page-padding);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--color-primary-dark);
+}
+
+.logo span {
+    color: var(--color-accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: var(--color-text);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+.nav-button {
+    background: var(--color-primary);
+    color: white;
+    padding: 13px 22px;
+    border-radius: var(--radius-pill);
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.nav-button:hover {
+    background: var(--color-primary-dark);
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    max-width: var(--page-width);
+    min-height: 570px;
+    margin: auto;
+    padding: 85px var(--page-padding);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.eyebrow {
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin: 0 0 24px;
+}
+
+.hero h1 span {
+    color: var(--color-primary);
+}
+
+.hero-description {
+    max-width: 450px;
+    color: var(--color-muted);
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--color-primary);
+    color: white;
+    padding: 17px 26px;
+    border-radius: var(--radius-pill);
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px rgba(36, 92, 66, 0.15);
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(36, 92, 66, 0.22);
+}
+
+.hero-note {
+    margin-top: 24px;
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   5. HERO BOOK VISUAL
+========================================= */
+
+.hero-visual {
+    min-height: 420px;
+    background: linear-gradient(135deg, #eee9dc, #dcd8c8);
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-soft);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-decoration {
+    width: 230px;
+    height: 320px;
+    padding: 12px;
+    background: #d5c6a5;
+    border-radius: 5px 12px 12px 5px;
+    box-shadow: var(--shadow-soft);
+    transform: rotate(-6deg);
+    transition: transform 0.4s ease;
+}
+
+.hero-visual:hover .book-decoration {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.book-cover {
+    height: 100%;
+    background: var(--color-primary-dark);
+    color: #f8f0d9;
+    padding: 28px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.book-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.book-title {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.book-author {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 35px;
+    right: 25px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-soft);
+    font-size: 12px;
+    color: var(--color-text);
+    animation: floatNote 3s ease-in-out infinite;
+}
+
+.floating-note span {
+    color: var(--color-accent);
+}
+
+@keyframes floatNote {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+/* =========================================
+   6. FEATURED BOOKS SECTION
+========================================= */
+
+.featured-books {
+    padding: 90px var(--page-padding);
+    background: var(--color-surface);
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--color-primary-dark);
+    font-size: clamp(30px, 4vw, 44px);
+    margin: 12px 0;
+}
+
+.section-heading > p:last-child {
+    color: var(--color-muted);
+    line-height: 1.7;
+}
+
+.books-grid {
+    max-width: var(--page-width);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.book-card {
+    min-width: 0;
+    background: var(--color-background);
+    border-radius: var(--radius-small);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-soft);
+}
+
+.book-image {
+    min-height: 300px;
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    color: #ffffff;
+    text-align: center;
+}
+
+.cover-one {
+    background: #245c42;
+}
+
+.cover-two {
+    background: #8b5945;
+}
+
+.cover-three {
+    background: #354b66;
+}
+
+.cover-four {
+    background: #725b73;
+}
+
+.cover-category {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.book-image h3 {
+    font-size: 29px;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.cover-author {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.book-info {
+    padding: 20px 16px;
+}
+
+.book-info h3 {
+    color: var(--color-text);
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.book-info > p {
+    color: var(--color-muted);
+    font-size: 13px;
+    margin: 0 0 20px;
+}
+
+.book-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.book-price {
+    color: var(--color-primary);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.add-to-cart {
+    background: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.add-to-cart:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   7. BOOK CATEGORIES
+========================================= */
+
+.categories-section {
+    padding: 90px var(--page-padding);
+    background: var(--color-background);
+}
+
+.categories-grid {
+    max-width: var(--page-width);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.category-card {
+    padding: 35px 20px;
+    background: var(--color-surface);
+    border: 1px solid #e9e5da;
+    border-radius: var(--radius-large);
+
+    text-align: center;
+    color: var(--color-text);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-soft);
+}
+
+.category-icon {
+    font-size: 36px;
+}
+
+.category-card h3 {
+    color: var(--color-primary);
+    margin: 18px 0 10px;
+}
+
+.category-card p {
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   8. SHOPPING CART SECTION
+========================================= */
+
+.shopping-cart {
+    padding: 70px 6%;
+    background: #f5f2e9;
+}
+
+.shopping-cart h2 {
+    text-align: center;
+    color: var(--color-primary-dark);
+    margin-bottom: 35px;
+}
+
+#cart-items {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cart-item {
+    background: var(--color-surface);
+    padding: 24px;
+    margin: 15px auto;
+    border-radius: 12px;
+    border: 1px solid #e8e3d7;
+    box-shadow: 0 5px 15px rgba(28, 54, 39, 0.07);
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    max-width: 800px;
+}
+
+.cart-item h3 {
+    color: var(--color-primary-dark);
+    margin: 0;
+    font-size: 18px;
+}
+
+.cart-item p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   9. QUANTITY CONTROLS
+========================================= */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.quantity-controls button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    background: var(--color-primary);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quantity-controls button:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+}
+
+.quantity-controls span {
+    font-size: 16px;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+.remove-book {
+    background: #f5e8e5;
+    color: #a33b32;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-book:hover {
+    background: #a33b32;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   10. ORDER SUMMARY
+========================================= */
+
+.cart-summary {
+    max-width: 800px;
+    margin: 30px auto 0;
+    padding: 28px;
+
+    background: var(--color-surface);
+    color: var(--color-text);
+
+    border: 1px solid #e8e3d7;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(28, 54, 39, 0.08);
+
+    text-align: left;
+}
+
+.cart-summary h3 {
+    color: var(--color-primary-dark);
+    margin: 0 0 22px;
+    font-size: 21px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    margin: 17px 0;
+    color: var(--color-muted);
+    font-size: 15px;
+}
+
+.grand-total {
+    color: var(--color-primary-dark);
+    font-size: 20px;
+    padding-top: 12px;
+}
+
+
+/* =========================================
+   11. CHECKOUT BUTTON
+========================================= */
+
+.checkout-button {
+    width: 100%;
+    background: linear-gradient(135deg, #245c42, #356b4d);
+    color: #ffffff;
+
+    padding: 17px 20px;
+    border: 2px solid var(--color-accent);
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+
+    margin-top: 22px;
+
+    box-shadow: 0 5px 15px rgba(35, 75, 56, 0.2);
+    transition: all 0.3s ease;
+}
+
+.checkout-button:hover {
+    background: linear-gradient(135deg, #c49a55, #dfc27e);
+    color: var(--color-primary-dark);
+
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(35, 75, 56, 0.25);
+}
+
+.checkout-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   12. CHECKOUT SECTION
+========================================= */
+
+.checkout-section {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+
+    background: var(--color-surface);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(28, 54, 39, 0.12);
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.checkout-section h2 {
+    color: var(--color-primary-dark);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.checkout-section > p {
+    color: var(--color-muted);
+    margin-bottom: 25px;
+}
+
+#checkout-form {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-primary-dark);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #d6d6d6;
+    border-radius: 6px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    box-sizing: border-box;
+    outline: none;
+
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-primary);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.place-order-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+
+    background: var(--color-primary);
+    color: #ffffff;
+
+    border: 2px solid var(--color-accent);
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.place-order-button:hover {
+    background: var(--color-accent);
+    color: var(--color-primary-dark);
+
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.place-order-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   13. FOOTER SECTION
+========================================= */
+
+.site-footer {
+    background: var(--color-primary-dark);
+    color: #ffffff;
+    padding: 65px var(--page-padding) 20px;
+}
+
+.footer-content {
+    max-width: var(--page-width);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 60px;
+
+    padding-bottom: 45px;
+}
+
+.footer-brand .logo {
+    color: #ffffff;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    max-width: 300px;
+    color: #d2ded5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 15px;
+    margin: 5px 0 10px;
+    color: #ffffff;
+}
+
+.footer-links a {
+    color: #d2ded5;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+.footer-contact p {
+    color: #d2ded5;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    max-width: var(--page-width);
+    margin: auto;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #c4d0c6;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   14. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .books-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================
+   15. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-button {
+        padding: 11px 16px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 45px;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero-visual {
+        min-height: 380px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .shopping-cart {
+        padding: 45px 5%;
+    }
+
+    .shopping-cart h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .cart-summary {
+        margin-top: 25px;
+        padding: 22px;
+    }
+}
+
+
+/* =========================================
+   16. SMALL MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .featured-books {
+        padding: 65px 18px;
+    }
+
+    .books-grid {
+        gap: 15px;
+    }
+
+    .book-image {
+        min-height: 230px;
+        padding: 18px 12px;
+    }
+
+    .book-image h3 {
+        font-size: 22px;
+    }
+
+    .book-info {
+        padding: 14px 10px;
+    }
+
+    .book-info h3 {
+        font-size: 14px;
+    }
+
+    .book-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+    .cart-item {
+        padding: 18px;
+    }
+
+    .cart-summary {
+        padding: 18px;
+    }
+
+    .cart-summary h3 {
+        font-size: 18px;
+    }
+
+    .summary-row {
+        font-size: 14px;
+    }
+
+    .grand-total {
+        font-size: 18px;
+    }
+
+    .checkout-button {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .checkout-section {
+        width: 92%;
+        margin: 35px auto;
+        padding: 25px 20px;
+    }
+
+    .checkout-section h2 {
+        font-size: 23px;
+    }
+}
+
+/* Print Receipt Button */
+.print-receipt {
+    background: #234b38;
+    color: #ffffff;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.print-receipt:hover {
+    background: #183728;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.print-receipt:active {
+    transform: translateY(0);
+}
+
+/* Print Receipt Layout */
+@media print {
+
+    /* Hide everything on the page */
+    body * {
+        visibility: hidden;
+    }
+
+    /* Show only the order confirmation */
+    #order-confirmation,
+    #order-confirmation * {
+        visibility: visible;
+    }
+
+    /* Position the receipt for printing */
+    #order-confirmation {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 30px;
+        background: white;
+        color: black;
+        box-shadow: none;
+    }
+
+    /* Hide the print button from the receipt */
+    .print-receipt {
+        display: none;
+    }
+}
+
+
+
+/* =========================================
+   END OF CACTUS BOOKSTORE STYLESHEET
+========================================= */

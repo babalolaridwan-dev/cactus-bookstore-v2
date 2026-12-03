@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover your next favourite book at Cactus Bookstore.">
+
+    <title>Cactus Bookstore</title>
+
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="#" class="logo">CACTUS<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#books">Browse Books</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#books" class="nav-button">Explore Books</a>
+
+            <span class="cart-count">
+                Cart: <span id="cart-count">0</span>
+            </span>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+
+                <h1>
+                    Find stories<br>
+                    that <span>stay with you.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover inspiring stories, fresh perspectives
+                    and books worth keeping. Your next favourite
+                    read is waiting for you.
+                </p>
+
+                <a href="#books" class="primary-button">
+                    Explore Our Collection →
+                </a>
+
+                <p class="hero-note">
+                    A little world of books, just for you.
+                </p>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="book-decoration">
+                    <div class="book-cover">
+
+                        <span class="book-label">A CACTUS BOOKSTORE PICK</span>
+
+                        <span class="book-title">
+                            THE ART OF<br>GROWING
+                        </span>
+
+                        <span class="book-author">
+                            A JOURNEY OF DISCOVERY
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="floating-note">
+                    <span>✦</span> Find your next favourite
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Books Section -->
+        <section class="featured-books" id="books">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">THE READING COLLECTION</p>
+
+                <h2>Discover Your Next Favourite</h2>
+
+                <p>
+                    Handpicked reads for curious minds and passionate readers.
+                </p>
+
+            </div>
+
+            <div class="books-grid">
+
+                <!-- Book One -->
+                <article class="book-card">
+
+                    <div class="book-image cover-one">
+                        <span class="cover-category">PERSONAL GROWTH</span>
+                        <h3>The Art of<br>Growing</h3>
+                        <span class="cover-author">JAMES WILSON</span>
+                    </div>
+
+                    <div class="book-info">
+
+                        <h3>The Art of Growing</h3>
+                        <p>James Wilson</p>
+
+                        <div class="book-bottom">
+
+                            <span class="book-price">₦8,500</span>
+
+                            <button class="add-to-cart"
+                                data-name="The Art of Growing"
+                                data-price="8500">
+                                Add to Cart
+                            </button>
+
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- Book Two -->
+                <article class="book-card">
+
+                    <div class="book-image cover-two">
+                        <span class="cover-category">FICTION</span>
+                        <h3>Beyond<br>The Horizon</h3>
+                        <span class="cover-author">EMILY CARTER</span>
+                    </div>
+
+                    <div class="book-info">
+
+                        <h3>Beyond The Horizon</h3>
+                        <p>Emily Carter</p>
+
+                        <div class="book-bottom">
+
+                            <span class="book-price">₦7,000</span>
+
+                            <button class="add-to-cart"
+                                data-name="Beyond The Horizon"
+                                data-price="7000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- Book Three -->
+                <article class="book-card">
+
+                    <div class="book-image cover-three">
+                        <span class="cover-category">BUSINESS</span>
+                        <h3>Think<br>Build<br>Achieve</h3>
+                        <span class="cover-author">DAVID MORGAN</span>
+                    </div>
+
+                    <div class="book-info">
+
+                        <h3>Think Build Achieve</h3>
+                        <p>David Morgan</p>
+
+                        <div class="book-bottom">
+
+                            <span class="book-price">₦9,500</span>
+
+                            <button class="add-to-cart"
+                                data-name="Think Build Achieve"
+                                data-price="9500">
+                                Add to Cart
+                            </button>
+
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- Book Four -->
+                <article class="book-card">
+
+                    <div class="book-image cover-four">
+                        <span class="cover-category">LITERATURE</span>
+                        <h3>Whispers<br>Of Time</h3>
+                        <span class="cover-author">OLIVIA REED</span>
+                    </div>
+
+                    <div class="book-info">
+
+                        <h3>Whispers Of Time</h3>
+                        <p>Olivia Reed</p>
+
+                        <div class="book-bottom">
+
+                            <span class="book-price">₦6,500</span>
+
+                            <button class="add-to-cart"
+                                data-name="Whispers Of Time"
+                                data-price="6500">
+                                Add to Cart
+                            </button>
+
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+<!-- Shopping Cart Section -->
+<section class="shopping-cart" id="cart">
+    <h2>Your Shopping Cart</h2>
+
+    <div id="cart-items">
+        <p>Your cart is currently empty.</p>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="cart-summary">
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+            <span>Items Subtotal:</span>
+            <span>₦<span id="items-subtotal">0</span></span>
+        </div>
+
+        <div class="summary-row">
+            <span>Delivery Fee:</span>
+            <span>₦<span id="delivery-fee">0</span></span>
+        </div>
+
+        <hr>
+
+        <div class="summary-row grand-total">
+            <strong>Grand Total:</strong>
+            <strong>₦<span id="cart-total">0</span></strong>
+        </div>
+
+        <button id="checkout-button" class="checkout-button">
+            Proceed to Checkout
+        </button>
+    </div>
+</section>
+
+<!-- Checkout Section -->
+<section class="checkout-section" id="checkout-section" hidden>
+    <h2>Complete Your Order</h2>
+    <p>Please provide your delivery details below.</p>
+
+    <form id="checkout-form">
+
+        <div class="form-group">
+            <label for="customer-name">Full Name</label>
+            <input
+                type="text"
+                id="customer-name"
+                name="customer-name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="customer-phone">Phone Number</label>
+            <input
+                type="tel"
+                id="customer-phone"
+                name="customer-phone"
+                placeholder="Enter your phone number"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="delivery-address">Delivery Address</label>
+            <textarea
+                id="delivery-address"
+                name="delivery-address"
+                placeholder="Enter your full delivery address"
+                rows="4"
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="place-order-button">
+            Place Order
+        </button>
+
+    </form>
+
+<!-- Order Confirmation -->
+<div id="order-confirmation" class="order-confirmation" hidden>
+
+    <h2>Thank You for Your Order!</h2>
+
+    <p>Your order has been received successfully.</p>
+
+    <h3>Customer Details</h3>
+
+    <p>Name: <span id="confirmed-customer"></span></p>
+    <p>Phone: <span id="confirmed-phone"></span></p>
+    <p>Address: <span id="confirmed-address"></span></p>
+
+    <h3>Order Summary</h3>
+
+    <div id="confirmed-items"></div>
+
+    <p>Items Subtotal: ₦<span id="confirmed-subtotal"></span></p>
+    <p>Delivery Fee: ₦<span id="confirmed-delivery"></span></p>
+
+    <h3>Grand Total: ₦<span id="confirmed-total"></span></h3>
+    <button id="print-receipt" class="print-receipt">
+    Print Receipt
+    </button>
+
+</div>
+
+</section>
+
+
+        <!-- Book Categories Section -->
+        <section class="categories-section" id="categories">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">EXPLORE BY INTEREST</p>
+
+                <h2>Find Your Reading Corner</h2>
+
+                <p>
+                    Whatever you're interested in, there's a book for you.
+                </p>
+
+            </div>
+
+            <div class="categories-grid">
+
+                <a href="#" class="category-card">
+                    <span class="category-icon">📖</span>
+                    <h3>Fiction</h3>
+                    <p>Stories that inspire imagination.</p>
+                </a>
+
+                <a href="#" class="category-card">
+                    <span class="category-icon">💼</span>
+                    <h3>Business</h3>
+                    <p>Knowledge to grow your ideas.</p>
+                </a>
+
+                <a href="#" class="category-card">
+                    <span class="category-icon">💻</span>
+                    <h3>Technology</h3>
+                    <p>Explore the world of innovation.</p>
+                </a>
+
+                <a href="#" class="category-card">
+                    <span class="category-icon">❤️</span>
+                    <h3>Romance</h3>
+                    <p>Stories about love and connection.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">CACTUS<span>.</span></a>
+
+                <p>
+                    Discover inspiring stories, fresh perspectives
+                    and books worth keeping.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#books">Browse Books</a>
+                <a href="#categories">Categories</a>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Get in Touch</h3>
+
+                <p>Email: hello@cactusbookstore.com</p>
+                <p>We'd love to hear from you.</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cactus Bookstore. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="../static/script.js"></script>
+
+</body>
+</html>
